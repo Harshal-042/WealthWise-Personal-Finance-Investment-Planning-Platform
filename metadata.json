@@ -1,0 +1,6 @@
+{
+  "name": "WealthWise – Personal Finance & Investment Planning Platform",
+  "description": "Make Smarter Financial Decisions. A full-stack personal finance and investment planning platform featuring personalized investment recommendations powered by a Python Flask microservice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
